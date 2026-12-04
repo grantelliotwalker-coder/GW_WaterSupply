@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:40:50.341583+00:00",
+  "generated_at": "2026-12-04T11:41:16.111316+00:00",
   "latest_reading": "2026-12-02T00:00:00.000+10:00",
   "count": 379,
   "total_ML": 55355238.363,
@@ -81,30 +81,6 @@
       ]
     },
     {
-      "matched_on": "station_no:212212",
-      "kept": {
-        "name": "GLENQUARRY CUT",
-        "no": "212212",
-        "ts_id": "580079010",
-        "time": "2026-12-02T00:00:00.000+10:00",
-        "volume_ML": 24519.7,
-        "lat": -34.540464,
-        "lon": 150.499086,
-        "state": "NSW"
-      },
-      "excluded": [
-        {
-          "name": "Wingecarribee",
-          "no": "212212.3",
-          "ts_id": "369570010",
-          "time": "2026-11-30T00:00:00.000+10:00",
-          "volume_ML": 19055.6,
-          "lat": -34.5559095,
-          "lon": 150.4975415
-        }
-      ]
-    },
-    {
       "matched_on": "station_no:212243",
       "kept": {
         "name": "Warragamba Dam",
@@ -158,6 +134,30 @@
           "volume_ML": 6868.815,
           "lat": -34.6424245,
           "lon": 150.4984335
+        }
+      ]
+    },
+    {
+      "matched_on": "station_no:212212",
+      "kept": {
+        "name": "GLENQUARRY CUT",
+        "no": "212212",
+        "ts_id": "580079010",
+        "time": "2026-12-02T00:00:00.000+10:00",
+        "volume_ML": 24519.7,
+        "lat": -34.540464,
+        "lon": 150.499086,
+        "state": "NSW"
+      },
+      "excluded": [
+        {
+          "name": "Wingecarribee",
+          "no": "212212.3",
+          "ts_id": "369570010",
+          "time": "2026-11-30T00:00:00.000+10:00",
+          "volume_ML": 19055.6,
+          "lat": -34.5559095,
+          "lon": 150.4975415
         }
       ]
     },
@@ -1681,24 +1681,6 @@
       ]
     },
     {
-      "name": "GLENQUARRY CUT",
-      "no": "212212",
-      "ts_id": "580079010",
-      "time": "2026-12-02T00:00:00.000+10:00",
-      "volume_ML": 24519.7,
-      "lat": -34.540464,
-      "lon": 150.499086,
-      "state": "NSW",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 676.41,
-          "time": "2026-12-02T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
       "name": "AMPHITHEATRE RES. HG",
       "no": "408216A",
       "ts_id": "233309010",
@@ -1867,6 +1849,24 @@
       "lat": -37.2794,
       "lon": 143.54474,
       "state": "VIC"
+    },
+    {
+      "name": "GLENQUARRY CUT",
+      "no": "212212",
+      "ts_id": "580079010",
+      "time": "2026-12-02T00:00:00.000+10:00",
+      "volume_ML": 24519.7,
+      "lat": -34.540464,
+      "lon": 150.499086,
+      "state": "NSW",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 676.41,
+          "time": "2026-12-02T00:00:00.000+10:00"
+        }
+      ]
     },
     {
       "name": "CENTENARY RES HG",
@@ -2815,6 +2815,24 @@
       ]
     },
     {
+      "name": "Barossa Reservoir (SA Water)",
+      "no": "SAWBARS.1",
+      "ts_id": "429773010",
+      "time": "2026-11-22T00:30:00.000+10:00",
+      "volume_ML": 4056.31,
+      "lat": -34.6516350063576,
+      "lon": 138.850343543763,
+      "state": "SA",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 23.82,
+          "time": "2026-11-22T00:30:00.000+10:00"
+        }
+      ]
+    },
+    {
       "name": "Mannum Summit Storage (SA Water)",
       "no": "SAWMASS.1",
       "ts_id": "429924010",
@@ -3115,6 +3133,60 @@
       ]
     },
     {
+      "name": "MEADOWBANK LAKE - AT DAM",
+      "no": "565.1",
+      "ts_id": "371873010",
+      "time": "2026-12-01T00:00:00.000+10:00",
+      "volume_ML": 28775.993,
+      "lat": -42.61080556,
+      "lon": 146.8457778,
+      "state": "TAS",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 73.212,
+          "time": "2026-12-01T00:00:00.000+10:00"
+        }
+      ]
+    },
+    {
+      "name": "WATTS RIV-MAROONDAH",
+      "no": "229130A",
+      "ts_id": "292665010",
+      "time": "2026-11-30T00:00:00.000+10:00",
+      "volume_ML": 22327.889,
+      "lat": -37.642771,
+      "lon": 145.55495,
+      "state": "VIC",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 16.334,
+          "time": "2026-11-30T00:00:00.000+10:00"
+        }
+      ]
+    },
+    {
+      "name": "Harding Dam",
+      "no": "ODSS_22257_SLEVELM.1",
+      "ts_id": "370862010",
+      "time": "2026-11-23T02:00:00.000+10:00",
+      "volume_ML": 43981.155,
+      "lat": -21.0118435,
+      "lon": 117.1161005,
+      "state": "WA",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 58.386,
+          "time": "2026-11-23T02:00:00.000+10:00"
+        }
+      ]
+    },
+    {
       "name": "Lake Eildon",
       "no": "sp-o10334",
       "ts_id": "368065010",
@@ -3332,24 +3404,6 @@
           "parameter": "Storage Level",
           "unit": "meter",
           "value": 152.371,
-          "time": "2026-12-01T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
-      "name": "Lockyer Ck at Lake Clarendon Dam HW",
-      "no": "143235A",
-      "ts_id": "368766010",
-      "time": "2026-12-01T00:00:00.000+10:00",
-      "volume_ML": 22373.944,
-      "lat": -17.2832819106427,
-      "lon": 153.693592341364,
-      "state": "QLD",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 95.409,
           "time": "2026-12-01T00:00:00.000+10:00"
         }
       ]
@@ -3631,24 +3685,6 @@
       ]
     },
     {
-      "name": "Somerset",
-      "no": "143305A",
-      "ts_id": "368803010",
-      "time": "2026-12-01T00:00:00.000+10:00",
-      "volume_ML": 303003.264,
-      "lat": -27.1149826177792,
-      "lon": 152.557359117941,
-      "state": "QLD",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 97.007,
-          "time": "2026-12-01T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
       "name": "Painkalac Creek Dam",
       "no": "RE961",
       "ts_id": "435453010",
@@ -3788,6 +3824,24 @@
           "parameter": "Storage Level",
           "unit": "meter",
           "value": 63.922,
+          "time": "2026-12-01T00:00:00.000+10:00"
+        }
+      ]
+    },
+    {
+      "name": "Lockyer Ck at Lake Clarendon Dam HW",
+      "no": "143235A",
+      "ts_id": "368766010",
+      "time": "2026-12-01T00:00:00.000+10:00",
+      "volume_ML": 22373.944,
+      "lat": -17.2832819106427,
+      "lon": 153.693592341364,
+      "state": "QLD",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 95.409,
           "time": "2026-12-01T00:00:00.000+10:00"
         }
       ]
@@ -3955,74 +4009,20 @@
       ]
     },
     {
-      "name": "Barossa Reservoir (SA Water)",
-      "no": "SAWBARS.1",
-      "ts_id": "429773010",
-      "time": "2026-11-22T00:30:00.000+10:00",
-      "volume_ML": 4056.31,
-      "lat": -34.6516350063576,
-      "lon": 138.850343543763,
-      "state": "SA",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 23.82,
-          "time": "2026-11-22T00:30:00.000+10:00"
-        }
-      ]
-    },
-    {
-      "name": "MEADOWBANK LAKE - AT DAM",
-      "no": "565.1",
-      "ts_id": "371873010",
+      "name": "Somerset",
+      "no": "143305A",
+      "ts_id": "368803010",
       "time": "2026-12-01T00:00:00.000+10:00",
-      "volume_ML": 28775.993,
-      "lat": -42.61080556,
-      "lon": 146.8457778,
-      "state": "TAS",
+      "volume_ML": 303003.264,
+      "lat": -27.1149826177792,
+      "lon": 152.557359117941,
+      "state": "QLD",
       "parameters": [
         {
           "parameter": "Storage Level",
           "unit": "meter",
-          "value": 73.212,
+          "value": 97.007,
           "time": "2026-12-01T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
-      "name": "WATTS RIV-MAROONDAH",
-      "no": "229130A",
-      "ts_id": "292665010",
-      "time": "2026-11-30T00:00:00.000+10:00",
-      "volume_ML": 22327.889,
-      "lat": -37.642771,
-      "lon": 145.55495,
-      "state": "VIC",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 16.334,
-          "time": "2026-11-30T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
-      "name": "Harding Dam",
-      "no": "ODSS_22257_SLEVELM.1",
-      "ts_id": "370862010",
-      "time": "2026-11-23T02:00:00.000+10:00",
-      "volume_ML": 43981.155,
-      "lat": -21.0118435,
-      "lon": 117.1161005,
-      "state": "WA",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 58.386,
-          "time": "2026-11-23T02:00:00.000+10:00"
         }
       ]
     },
@@ -4181,24 +4181,6 @@
       ]
     },
     {
-      "name": "Claude Wharton HW",
-      "no": "136003C",
-      "ts_id": "300713010",
-      "time": "2026-12-01T00:00:00.000+10:00",
-      "volume_ML": 8162.064,
-      "lat": -25.61474,
-      "lon": 151.595,
-      "state": "QLD",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 92.93,
-          "time": "2026-12-01T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
       "name": "Paradise Dam (Alert)",
       "no": "136024B",
       "ts_id": "379877010",
@@ -4212,6 +4194,24 @@
           "parameter": "Storage Level",
           "unit": "meter",
           "value": 61.862,
+          "time": "2026-12-01T00:00:00.000+10:00"
+        }
+      ]
+    },
+    {
+      "name": "Neville Hewitt Weir",
+      "no": "130304B",
+      "ts_id": "299736010",
+      "time": "2026-12-01T00:00:00.000+10:00",
+      "volume_ML": 11144.094,
+      "lat": -24.172467,
+      "lon": 149.813974,
+      "state": "QLD",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 80.444,
           "time": "2026-12-01T00:00:00.000+10:00"
         }
       ]
@@ -5435,24 +5435,6 @@
       ]
     },
     {
-      "name": "Neville Hewitt Weir",
-      "no": "130304B",
-      "ts_id": "299736010",
-      "time": "2026-12-01T00:00:00.000+10:00",
-      "volume_ML": 11144.094,
-      "lat": -24.172467,
-      "lon": 149.813974,
-      "state": "QLD",
-      "parameters": [
-        {
-          "parameter": "Storage Level",
-          "unit": "meter",
-          "value": 80.444,
-          "time": "2026-12-01T00:00:00.000+10:00"
-        }
-      ]
-    },
-    {
       "name": "Lake Eucumbene RL",
       "no": "222538",
       "ts_id": "324989010",
@@ -5656,6 +5638,24 @@
           "parameter": "Storage Level",
           "unit": "meter",
           "value": 413.017,
+          "time": "2026-12-01T00:00:00.000+10:00"
+        }
+      ]
+    },
+    {
+      "name": "Claude Wharton HW",
+      "no": "136003C",
+      "ts_id": "300713010",
+      "time": "2026-12-01T00:00:00.000+10:00",
+      "volume_ML": 8162.064,
+      "lat": -25.61474,
+      "lon": 151.595,
+      "state": "QLD",
+      "parameters": [
+        {
+          "parameter": "Storage Level",
+          "unit": "meter",
+          "value": 92.93,
           "time": "2026-12-01T00:00:00.000+10:00"
         }
       ]
