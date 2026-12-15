@@ -675,6 +675,16 @@
       "date": "2026-12-14",
       "volume_ML": 78980.283,
       "Storage Level": 550.649
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 78968.903,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 78968.903,
+      "Storage Level": 550.645
     }
   ],
   "410742": [
@@ -1354,6 +1364,16 @@
       "date": "2026-12-14",
       "volume_ML": 48899.46,
       "Storage Level": 946.726
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 48785.394,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 48785.394,
+      "Storage Level": 946.674
     }
   ],
   "410748": [
@@ -2034,6 +2054,16 @@
       "date": "2026-12-14",
       "volume_ML": 120600.594,
       "Storage Level": 662.929
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 120569.838,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 120569.838,
+      "Storage Level": 662.925
     }
   ],
   "410717": [
@@ -2714,6 +2744,16 @@
       "date": "2026-12-14",
       "volume_ML": 9552.965,
       "Storage Level": 775.548
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 9492.822,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 9492.822,
+      "Storage Level": 775.463
     }
   ],
   "G8150011": [
@@ -3393,6 +3433,16 @@
       "date": "2026-12-14",
       "volume_ML": 238181.253,
       "Storage Level": 44.255
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 238037.498,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 238037.498,
+      "Storage Level": 44.251
     }
   ],
   "401027": [
@@ -4070,6 +4120,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 2498696.594,
+      "Storage Level": 189.312
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2491092.106,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2491092.106,
       "Storage Level": 189.312
     }
   ],
@@ -4749,6 +4809,16 @@
       "date": "2026-12-14",
       "volume_ML": 6622.252,
       "Storage Level": 99.993
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6570.434,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6570.434,
+      "Storage Level": 99.993
     }
   ],
   "219033": [
@@ -5427,6 +5497,16 @@
       "date": "2026-12-14",
       "volume_ML": 893.557,
       "Storage Level": 902.047
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 862.971,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 862.971,
+      "Storage Level": 902.047
     }
   ],
   "41010922": [
@@ -6104,6 +6184,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 4389.217,
+      "Storage Level": 5.992
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4369.36,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4369.36,
       "Storage Level": 5.992
     }
   ],
@@ -6784,6 +6874,16 @@
       "date": "2026-12-14",
       "volume_ML": 3087.267,
       "Storage Level": 4.925
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3091.728,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3091.728,
+      "Storage Level": 4.925
     }
   ],
   "41010971": [
@@ -7462,6 +7562,16 @@
       "date": "2026-12-14",
       "volume_ML": 2281.17,
       "Storage Level": 0.728
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1792.754,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1792.754,
+      "Storage Level": 0.728
     }
   ],
   "425022": [
@@ -8139,6 +8249,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 12860.192,
+      "Storage Level": 55.348
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 12762.917,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 12762.917,
       "Storage Level": 55.348
     }
   ],
@@ -8820,6 +8940,16 @@
       "date": "2026-12-14",
       "volume_ML": 1614.112,
       "Storage Level": 189.72
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1592.11,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1592.11,
+      "Storage Level": 189.72
     }
   ],
   "421148": [
@@ -9496,6 +9626,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 287738.954,
+      "Storage Level": 547.885
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 287585.111,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 287585.111,
       "Storage Level": 547.885
     }
   ],
@@ -10174,6 +10314,16 @@
       "date": "2026-12-14",
       "volume_ML": 49484.61,
       "Storage Level": 60.26
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 49262.88,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 49262.88,
+      "Storage Level": 60.25
     }
   ],
   "425046": [
@@ -10852,6 +11002,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 42326.88,
+      "Storage Level": 60.25
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42031.52,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 42031.52,
       "Storage Level": 60.25
     }
   ],
@@ -11532,6 +11692,16 @@
       "date": "2026-12-14",
       "volume_ML": 97833.796,
       "Storage Level": 524.381
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 97757.553,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 97757.553,
+      "Storage Level": 524.381
     }
   ],
   "412108": [
@@ -12110,6 +12280,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 81335.139
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 81335.139,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 81335.139
     }
   ],
@@ -12790,6 +12969,16 @@
       "date": "2026-12-14",
       "volume_ML": 682957.255,
       "Storage Level": 354.279
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 680518.708,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 680518.708,
+      "Storage Level": 354.279
     }
   ],
   "421078": [
@@ -13467,6 +13656,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 373768.357,
+      "Storage Level": 329.11
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 371203.648,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 371203.648,
       "Storage Level": 329.11
     }
   ],
@@ -14148,6 +14347,16 @@
       "date": "2026-12-14",
       "volume_ML": 762195.014,
       "Storage Level": 368.973
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 759385.311,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 759385.311,
+      "Storage Level": 368.973
     }
   ],
   "210097": [
@@ -14827,6 +15036,16 @@
       "date": "2026-12-14",
       "volume_ML": 690021.997,
       "Storage Level": 273.867
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 689116.928,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 689116.928,
+      "Storage Level": 273.867
     }
   ],
   "418035": [
@@ -15505,6 +15724,16 @@
       "date": "2026-12-14",
       "volume_ML": 714745.578,
       "Storage Level": 556.174
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 711976.264,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 711976.264,
+      "Storage Level": 556.088
     }
   ],
   "412106": [
@@ -16185,6 +16414,16 @@
       "date": "2026-12-14",
       "volume_ML": 34267.885,
       "Storage Level": 846.679
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 34199.747,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 34199.747,
+      "Storage Level": 846.679
     }
   ],
   "416030": [
@@ -16863,6 +17102,16 @@
       "date": "2026-12-14",
       "volume_ML": 119686.721,
       "Storage Level": 491.796
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 119679.391,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 119679.391,
+      "Storage Level": 491.794
     }
   ],
   "419080": [
@@ -17541,6 +17790,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 312864.812,
+      "Storage Level": 444.694
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 311636.382,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 311636.382,
       "Storage Level": 444.694
     }
   ],
@@ -18221,6 +18480,16 @@
       "date": "2026-12-14",
       "volume_ML": 8287.549,
       "Storage Level": 6.014
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 8325.596,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 8325.596,
+      "Storage Level": 6.014
     }
   ],
   "425023": [
@@ -18898,6 +19167,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 154965.198,
+      "Storage Level": 55.348
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 154799.847,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 154799.847,
       "Storage Level": 55.348
     }
   ],
@@ -19578,6 +19857,16 @@
       "date": "2026-12-14",
       "volume_ML": 788.773,
       "Storage Level": 202.791
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 774.931,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 774.931,
+      "Storage Level": 202.791
     }
   ],
   "41010928": [
@@ -20256,6 +20545,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 6371.139,
+      "Storage Level": 6.628
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 5592.635,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 5592.635,
       "Storage Level": 6.628
     }
   ],
@@ -20936,6 +21235,16 @@
       "date": "2026-12-14",
       "volume_ML": 998756.1,
       "Storage Level": 362.507
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 995131.89,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 995131.89,
+      "Storage Level": 362.507
     }
   ],
   "LAKE-FYANS-HG": [
@@ -21614,6 +21923,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 17695.43,
+      "Storage Level": 203.64
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 17672.55,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 17672.55,
       "Storage Level": 203.64
     }
   ],
@@ -22295,6 +22614,16 @@
       "date": "2026-12-14",
       "volume_ML": 24333.31,
       "Storage Level": 441.14
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 24275.48,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 24275.48,
+      "Storage Level": 441.13
     }
   ],
   "LAKE-BELLFD-HG": [
@@ -22975,6 +23304,16 @@
       "date": "2026-12-14",
       "volume_ML": 71667.26,
       "Storage Level": 275.03
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 71629.89,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 71629.89,
+      "Storage Level": 275.02
     }
   ],
   "MTCOLE-RES-HG": [
@@ -23653,6 +23992,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 801.5,
+      "Storage Level": 27.37
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 801.44,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 801.44,
       "Storage Level": 27.37
     }
   ],
@@ -24333,6 +24682,16 @@
       "date": "2026-12-14",
       "volume_ML": 5467.43,
       "Storage Level": 219.75
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 5428.48,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 5428.48,
+      "Storage Level": 219.74
     }
   ],
   "LAKE-LONSD-HG": [
@@ -25012,6 +25371,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 34063.25,
+      "Storage Level": 186.21
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 34000.26,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 34000.26,
       "Storage Level": 186.21
     }
   ],
@@ -25694,6 +26063,16 @@
       "date": "2026-12-14",
       "volume_ML": 126290.23,
       "Storage Level": 191.16
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 126149.19,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 126149.19,
+      "Storage Level": 191.15
     }
   ],
   "TAYLORS-LAKE-HG": [
@@ -26375,6 +26754,16 @@
       "date": "2026-12-14",
       "volume_ML": 26419.89,
       "Storage Level": 144.53
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 26410.96,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 26410.96,
+      "Storage Level": 144.53
     }
   ],
   "TOOLO-RES-HG": [
@@ -27055,6 +27444,16 @@
       "date": "2026-12-14",
       "volume_ML": 10269.88,
       "Storage Level": 156.56
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10209.84,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10209.84,
+      "Storage Level": 156.55
     }
   ],
   "232222A": [
@@ -27734,6 +28133,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 45739.99,
+      "Storage Level": 408.302
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 45739.99,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 45739.99,
       "Storage Level": 408.302
     }
@@ -28417,6 +28826,16 @@
       "date": "2026-12-14",
       "volume_ML": 75509.14,
       "Storage Level": 46.3
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 75479.53,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 75479.53,
+      "Storage Level": 46.3
     }
   ],
   "418043B": [
@@ -29099,6 +29518,16 @@
       "date": "2026-12-14",
       "volume_ML": 1756.54,
       "Storage Level": 218.36
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1700.63,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1700.63,
+      "Storage Level": 218.36
     }
   ],
   "232220A": [
@@ -29777,6 +30206,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 179.84,
+      "Storage Level": 3.1
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 179.84,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 179.84,
       "Storage Level": 3.1
     }
@@ -30461,6 +30900,16 @@
       "date": "2026-12-14",
       "volume_ML": 4964.3,
       "Storage Level": 135.48
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4954.2,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4954.2,
+      "Storage Level": 135.47
     }
   ],
   "232219A": [
@@ -31041,6 +31490,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 420.143
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 420.143,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 420.143
     }
   ],
@@ -31623,6 +32081,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 546.8
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 546.8,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 546.8
     }
   ],
   "407334A": [
@@ -32204,6 +32671,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 857.69
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 857.69,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 857.69
     }
   ],
   "407326A": [
@@ -32784,6 +33260,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 118.583
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 118.583,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 118.583
     }
   ],
   "407335A": [
@@ -33363,6 +33848,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 163.64
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 163.64,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 163.64
     }
   ],
@@ -34140,6 +34634,17 @@
       "volume_ML": 24973.86,
       "Storage Level": 16.539,
       "Water Temperature": 25.66
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 24812.05,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 24812.05,
+      "Storage Level": 16.519,
+      "Water Temperature": 26.1
     }
   ],
   "A4261093": [
@@ -34915,6 +35420,17 @@
       "volume_ML": 647751.424,
       "Storage Level": 26.761,
       "Water Temperature": 21.41
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 645974.158,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 645974.158,
+      "Storage Level": 26.747,
+      "Water Temperature": 21.59
     }
   ],
   "425021": [
@@ -35594,6 +36110,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 226856.422,
+      "Storage Level": 59.781
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 231145.653,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 231145.653,
       "Storage Level": 59.781
     }
   ],
@@ -36275,6 +36801,16 @@
       "date": "2026-12-14",
       "volume_ML": 209151.554,
       "Storage Level": 323.383
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 208005.074,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 208005.074,
+      "Storage Level": 323.383
     }
   ],
   "412107": [
@@ -36953,6 +37489,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 31896.432,
+      "Storage Level": 156.789
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 31550.859,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 31550.859,
       "Storage Level": 156.789
     }
   ],
@@ -37633,6 +38179,16 @@
       "date": "2026-12-14",
       "volume_ML": 11237.435,
       "Storage Level": 129.766
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11231.365,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11231.365,
+      "Storage Level": 129.766
     }
   ],
   "425020": [
@@ -38312,6 +38868,16 @@
       "date": "2026-12-14",
       "volume_ML": 91351.748,
       "Storage Level": 60.231
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 90570.755,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 90570.755,
+      "Storage Level": 60.231
     }
   ],
   "233232A": [
@@ -38987,6 +39553,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 7552.382,
+      "Storage Level": 30.333
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 7552.382,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 7552.382,
       "Storage Level": 30.333
     }
@@ -39667,6 +40243,16 @@
       "date": "2026-12-14",
       "volume_ML": 1338.103,
       "Storage Level": 13.306
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1338.103,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1338.103,
+      "Storage Level": 13.306
     }
   ],
   "LKALBERT": [
@@ -40345,6 +40931,16 @@
       "date": "2026-12-14",
       "volume_ML": 272282.738,
       "Storage Level": 0.757
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 274113.82,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 274113.82,
+      "Storage Level": 0.768
     }
   ],
   "LKALEX": [
@@ -41022,6 +41618,16 @@
       "date": "2026-12-14",
       "volume_ML": 1625884.342,
       "Storage Level": 0.771
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1626496.391,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1626496.391,
+      "Storage Level": 0.772
     }
   ],
   "212205": [
@@ -42366,6 +42972,16 @@
       "date": "2026-12-14",
       "volume_ML": 1873707.84,
       "Storage Level": 113.95
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1872420.5,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1872420.5,
+      "Storage Level": 113.95
     }
   ],
   "212283.3": [
@@ -43235,6 +43851,16 @@
       "date": "2026-12-14",
       "volume_ML": 19372.97,
       "Storage Level": 662.75
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 19354.38,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 19354.38,
+      "Storage Level": 662.75
     }
   ],
   "212212": [
@@ -43910,6 +44536,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 24458.44,
+      "Storage Level": 676.4
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 24452.46,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 24452.46,
       "Storage Level": 676.4
     }
   ],
@@ -44588,6 +45224,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 229.98,
+      "Storage Level": 923.96
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 227.16,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 227.16,
       "Storage Level": 923.96
     }
   ],
@@ -45519,6 +46165,16 @@
       "date": "2026-12-14",
       "volume_ML": 140.1,
       "Storage Level": 951.51
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 140.44,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 140.44,
+      "Storage Level": 951.51
     }
   ],
   "212284": [
@@ -46195,6 +46851,16 @@
       "date": "2026-12-14",
       "volume_ML": 328.84,
       "Storage Level": 930.2
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 328.87,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 328.87,
+      "Storage Level": 930.2
     }
   ],
   "408216A": [
@@ -46775,6 +47441,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 70.331
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 70.331,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 70.331
     }
   ],
@@ -47645,6 +48320,18 @@
       "Water Course Level": 0.006,
       "Water Course Discharge": 0.0,
       "Storage Level": 10.54
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 5673.096,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 5673.096,
+      "Water Course Level": 0.006,
+      "Water Course Discharge": 0.0,
+      "Storage Level": 10.54
     }
   ],
   "225256A": [
@@ -48324,6 +49011,16 @@
       "date": "2026-12-14",
       "volume_ML": 722699.167,
       "Storage Level": 75.986
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 722653.833,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 722653.833,
+      "Storage Level": 75.983
     }
   ],
   "418.1": [
@@ -49001,6 +49698,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 252345.949,
+      "Storage Level": 949.635
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 252345.949,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 252345.949,
       "Storage Level": 949.635
     }
@@ -49682,6 +50389,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 8.0,
+      "Storage Level": 38.0
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 8.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 8.0,
       "Storage Level": 38.0
     }
@@ -50901,6 +51618,16 @@
       "date": "2026-12-14",
       "volume_ML": 1519.847,
       "Storage Level": 1147.731
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1677.762,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1677.762,
+      "Storage Level": 1147.842
     }
   ],
   "236.1": [
@@ -51579,6 +52306,16 @@
       "date": "2026-12-14",
       "volume_ML": 2264.075,
       "Storage Level": 1007.072
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2258.007,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2258.007,
+      "Storage Level": 1007.069
     }
   ],
   "508.1": [
@@ -52258,6 +52995,16 @@
       "date": "2026-12-14",
       "volume_ML": 542.843,
       "Storage Level": 919.698
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 533.777,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 533.777,
+      "Storage Level": 919.692
     }
   ],
   "228224A": [
@@ -52937,6 +53684,16 @@
       "date": "2026-12-14",
       "volume_ML": 37880.389,
       "Storage Level": 25.805
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 37845.111,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 37845.111,
+      "Storage Level": 25.796
     }
   ],
   "71": [
@@ -53614,6 +54371,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 17274.706,
+      "Storage Level": 441.098
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 17274.706,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 17274.706,
       "Storage Level": 441.098
     }
@@ -54294,6 +55061,16 @@
       "date": "2026-12-14",
       "volume_ML": 15352.978,
       "Storage Level": 759.504
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 15422.4,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 15422.4,
+      "Storage Level": 759.527
     }
   ],
   "295.1": [
@@ -54974,6 +55751,16 @@
       "date": "2026-12-14",
       "volume_ML": 135.691,
       "Storage Level": 523.143
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 53.893,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 53.893,
+      "Storage Level": 522.192
     }
   ],
   "629.1": [
@@ -55653,6 +56440,16 @@
       "date": "2026-12-14",
       "volume_ML": 17737.41,
       "Storage Level": 1120.328
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 17570.9,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 17570.9,
+      "Storage Level": 1120.271
     }
   ],
   "158.1": [
@@ -56329,6 +57126,16 @@
       "date": "2026-12-14",
       "volume_ML": 7086.073,
       "Storage Level": 125.477
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6701.902,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6701.902,
+      "Storage Level": 125.192
     }
   ],
   "294.1": [
@@ -57007,6 +57814,16 @@
       "date": "2026-12-14",
       "volume_ML": 21845.8,
       "Storage Level": 512.995
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 20414.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 20414.59,
+      "Storage Level": 512.583
     }
   ],
   "520.1": [
@@ -57684,6 +58501,16 @@
       "date": "2026-12-14",
       "volume_ML": 1157.63,
       "Storage Level": 1017.581
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1194.819,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1194.819,
+      "Storage Level": 1017.598
     }
   ],
   "579.1": [
@@ -58362,6 +59189,16 @@
       "date": "2026-12-14",
       "volume_ML": 627.501,
       "Storage Level": 341.762
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 626.243,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 626.243,
+      "Storage Level": 341.756
     }
   ],
   "RES_BEEWKFS": [
@@ -59042,6 +59879,16 @@
       "date": "2026-12-14",
       "volume_ML": 810.0,
       "Storage Level": 10.0
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 810.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 810.0,
+      "Storage Level": 10.0
     }
   ],
   "131.1": [
@@ -59720,6 +60567,16 @@
       "date": "2026-12-14",
       "volume_ML": 26874.236,
       "Storage Level": 735.553
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 25224.242,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 25224.242,
+      "Storage Level": 735.493
     }
   ],
   "171.1": [
@@ -60397,6 +61254,16 @@
       "date": "2026-12-14",
       "volume_ML": 2217.996,
       "Storage Level": 670.972
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2181.66,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2181.66,
+      "Storage Level": 670.93
     }
   ],
   "70": [
@@ -61613,6 +62480,16 @@
       "date": "2026-12-14",
       "volume_ML": 1037260.0,
       "Storage Level": 1026.459
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1035686.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1035686.0,
+      "Storage Level": 1026.448
     }
   ],
   "167.1": [
@@ -62290,6 +63167,16 @@
       "date": "2026-12-14",
       "volume_ML": 11593.331,
       "Storage Level": 665.202
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11571.642,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11571.642,
+      "Storage Level": 665.198
     }
   ],
   "370.1": [
@@ -62968,6 +63855,16 @@
       "date": "2026-12-14",
       "volume_ML": 15407.017,
       "Storage Level": 662.477
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 15338.573,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 15338.573,
+      "Storage Level": 662.433
     }
   ],
   "RES_BENWMSR": [
@@ -63648,6 +64545,16 @@
       "date": "2026-12-14",
       "volume_ML": 1136.0,
       "Storage Level": 16.0
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1136.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1136.0,
+      "Storage Level": 16.0
     }
   ],
   "229407A": [
@@ -64326,6 +65233,16 @@
       "date": "2026-12-14",
       "volume_ML": 25682.278,
       "Storage Level": 27.526
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 25648.333,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 25648.333,
+      "Storage Level": 27.506
     }
   ],
   "229412B": [
@@ -64785,6 +65702,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 109.5
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 110.889,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 110.889
     }
   ],
   "229412A": [
@@ -65365,6 +66291,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 108.222
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 108.944,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 108.944
     }
   ],
   "229607A": [
@@ -66043,6 +66978,16 @@
       "date": "2026-12-14",
       "volume_ML": 91909.833,
       "Storage Level": 47.001
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 91914.556,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 91914.556,
+      "Storage Level": 47.002
     }
   ],
   "594.1": [
@@ -66721,6 +67666,16 @@
       "date": "2026-12-14",
       "volume_ML": 3122.344,
       "Storage Level": 381.453
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2968.336,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2968.336,
+      "Storage Level": 381.32
     }
   ],
   "462.1": [
@@ -67399,6 +68354,16 @@
       "date": "2026-12-14",
       "volume_ML": 34020.868,
       "Storage Level": 736.998
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 33901.56,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 33901.56,
+      "Storage Level": 736.988
     }
   ],
   "229406A": [
@@ -68075,6 +69040,16 @@
       "date": "2026-12-14",
       "volume_ML": 23100.333,
       "Storage Level": 6.576
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 23032.056,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 23032.056,
+      "Storage Level": 6.562
     }
   ],
   "229411A": [
@@ -68656,6 +69631,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 123.833
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 121.722,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 121.722
     }
   ],
   "553.1": [
@@ -69334,6 +70318,16 @@
       "date": "2026-12-14",
       "volume_ML": 422.782,
       "Storage Level": 646.377
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 431.502,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 431.502,
+      "Storage Level": 646.407
     }
   ],
   "580.1": [
@@ -70012,6 +71006,16 @@
       "date": "2026-12-14",
       "volume_ML": 4614.65,
       "Storage Level": 125.217
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4164.018,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4164.018,
+      "Storage Level": 124.934
     }
   ],
   "408217A": [
@@ -70592,6 +71596,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 303.003
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 303.003,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 303.003
     }
   ],
@@ -71271,6 +72284,16 @@
       "date": "2026-12-14",
       "volume_ML": 498079.5,
       "Storage Level": 719.059
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 500125.7,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 500125.7,
+      "Storage Level": 719.111
     }
   ],
   "190.1": [
@@ -71952,6 +72975,16 @@
       "date": "2026-12-14",
       "volume_ML": 6320.89,
       "Storage Level": 231.313
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6152.624,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6152.624,
+      "Storage Level": 231.247
     }
   ],
   "592.1": [
@@ -72630,6 +73663,16 @@
       "date": "2026-12-14",
       "volume_ML": 3033.568,
       "Storage Level": 169.114
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2198.941,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2198.941,
+      "Storage Level": 168.726
     }
   ],
   "613.1": [
@@ -73308,6 +74351,16 @@
       "date": "2026-12-14",
       "volume_ML": 7445.221,
       "Storage Level": 472.498
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 7181.787,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 7181.787,
+      "Storage Level": 472.224
     }
   ],
   "573.1": [
@@ -73987,6 +75040,16 @@
       "date": "2026-12-14",
       "volume_ML": 3222.714,
       "Storage Level": 98.142
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2845.055,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2845.055,
+      "Storage Level": 97.672
     }
   ],
   "742.1": [
@@ -74665,6 +75728,16 @@
       "date": "2026-12-14",
       "volume_ML": 101910.3,
       "Storage Level": 97.577
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 96091.41,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 96091.41,
+      "Storage Level": 97.315
     }
   ],
   "229413A": [
@@ -75246,6 +76319,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 56.722
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 55.833,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 55.833
     }
   ],
   "656.1": [
@@ -75925,6 +77007,16 @@
       "date": "2026-12-14",
       "volume_ML": 276299.4,
       "Storage Level": 229.614
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 282511.3,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 282511.3,
+      "Storage Level": 229.839
     }
   ],
   "648.1": [
@@ -76603,6 +77695,16 @@
       "date": "2026-12-14",
       "volume_ML": 140941.5,
       "Storage Level": 307.547
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 140673.4,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 140673.4,
+      "Storage Level": 307.546
     }
   ],
   "229408A": [
@@ -77184,6 +78286,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 67.944
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 65.944,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 65.944
     }
   ],
   "229409A": [
@@ -77765,6 +78876,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 182.667
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 183.611,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 183.611
     }
   ],
   "562.1": [
@@ -78444,6 +79564,16 @@
       "date": "2026-12-14",
       "volume_ML": 123219.5,
       "Storage Level": 487.97
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 123002.8,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 123002.8,
+      "Storage Level": 487.946
     }
   ],
   "658.1": [
@@ -79122,6 +80252,16 @@
       "date": "2026-12-14",
       "volume_ML": 49204.04,
       "Storage Level": 159.132
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 47447.88,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 47447.88,
+      "Storage Level": 158.892
     }
   ],
   "627.1": [
@@ -79801,6 +80941,16 @@
       "date": "2026-12-14",
       "volume_ML": 8842.996,
       "Storage Level": 54.497
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 8415.083,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 8415.083,
+      "Storage Level": 54.263
     }
   ],
   "298.1": [
@@ -80478,6 +81628,16 @@
       "date": "2026-12-14",
       "volume_ML": 507335.3,
       "Storage Level": 235.248
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 502318.9,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 502318.9,
+      "Storage Level": 235.152
     }
   ],
   "229405A": [
@@ -81157,6 +82317,16 @@
       "date": "2026-12-14",
       "volume_ML": 33478.444,
       "Storage Level": 28.69
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 33791.944,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 33791.944,
+      "Storage Level": 28.794
     }
   ],
   "604.1": [
@@ -81833,6 +83003,16 @@
       "date": "2026-12-14",
       "volume_ML": 34941.08,
       "Storage Level": 122.069
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 32650.65,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 32650.65,
+      "Storage Level": 121.725
     }
   ],
   "646.1": [
@@ -82509,6 +83689,16 @@
       "date": "2026-12-14",
       "volume_ML": 6660776.0,
       "Storage Level": 292.353
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6665303.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6665303.0,
+      "Storage Level": 292.372
     }
   ],
   "228264A": [
@@ -83186,6 +84376,16 @@
       "date": "2026-12-14",
       "volume_ML": 7752.889,
       "Storage Level": 10.702
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 7752.944,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 7752.944,
+      "Storage Level": 10.702
     }
   ],
   "228268A": [
@@ -83767,6 +84967,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 121.0
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 121.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 121.0
     }
   ],
@@ -84445,6 +85654,16 @@
       "date": "2026-12-14",
       "volume_ML": 506154.149,
       "Storage Level": 36.174
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 504964.889,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 504964.889,
+      "Storage Level": 36.151
     }
   ],
   "A5100500": [
@@ -85123,6 +86342,16 @@
       "date": "2026-12-14",
       "volume_ML": 4271.191,
       "Storage Level": 9.246
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4263.749,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4263.749,
+      "Storage Level": 9.236
     }
   ],
   "BARKERSCREEK": [
@@ -85798,6 +87027,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1690.0,
+      "Storage Level": 364.528
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1690.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1690.0,
       "Storage Level": 364.528
     }
@@ -86476,6 +87715,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1236.0,
+      "Storage Level": 407.513
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1236.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1236.0,
       "Storage Level": 407.513
     }
@@ -87157,6 +88406,16 @@
       "date": "2026-12-14",
       "volume_ML": 11678.5,
       "Storage Level": 447.75
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11558.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11558.0,
+      "Storage Level": 447.698
     }
   ],
   "LAURISTON": [
@@ -87835,6 +89094,16 @@
       "date": "2026-12-14",
       "volume_ML": 19620.0,
       "Storage Level": 479.414
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 19590.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 19590.0,
+      "Storage Level": 479.397
     }
   ],
   "SANDHURST": [
@@ -88514,6 +89783,16 @@
       "date": "2026-12-14",
       "volume_ML": 2329.159,
       "Storage Level": 335.047
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2318.658,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2318.658,
+      "Storage Level": 335.01
     }
   ],
   "RBD1.RBD1DS01": [
@@ -89192,6 +90471,16 @@
       "date": "2026-12-14",
       "volume_ML": 3490.29,
       "Storage Level": -0.318
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3485.133,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3485.133,
+      "Storage Level": -0.333
     }
   ],
   "212232": [
@@ -89868,6 +91157,16 @@
       "date": "2026-12-14",
       "volume_ML": 69815.17,
       "Storage Level": 286.23
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 69716.62,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 69716.62,
+      "Storage Level": 286.23
     }
   ],
   "213210": [
@@ -90542,6 +91841,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 64483.68,
+      "Storage Level": 166.66
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 64439.4,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 64439.4,
       "Storage Level": 166.66
     }
   ],
@@ -91221,6 +92530,16 @@
       "date": "2026-12-14",
       "volume_ML": 1321.833,
       "Storage Level": 270.187
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1321.833,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1321.833,
+      "Storage Level": 270.187
     }
   ],
   "UPPERCOLIBAN": [
@@ -91898,6 +93217,16 @@
       "date": "2026-12-14",
       "volume_ML": 37611.6,
       "Storage Level": 505.518
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 37611.6,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 37611.6,
+      "Storage Level": 505.522
     }
   ],
   "407327A": [
@@ -92478,6 +93807,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 219.425
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 219.425,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 219.425
     }
   ],
@@ -93157,6 +94495,16 @@
       "date": "2026-12-14",
       "volume_ML": 22777.282,
       "Storage Level": 649.255
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 22899.632,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 22899.632,
+      "Storage Level": 649.266
     }
   ],
   "176.1": [
@@ -93837,6 +95185,16 @@
       "date": "2026-12-14",
       "volume_ML": 326687.2,
       "Storage Level": 841.815
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 327071.9,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 327071.9,
+      "Storage Level": 841.825
     }
   ],
   "179.1": [
@@ -94515,6 +95873,16 @@
       "date": "2026-12-14",
       "volume_ML": 338.93,
       "Storage Level": 655.375
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 293.843,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 293.843,
+      "Storage Level": 655.368
     }
   ],
   "286.1": [
@@ -95194,6 +96562,16 @@
       "date": "2026-12-14",
       "volume_ML": 37.881,
       "Storage Level": 519.54
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 15.922,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 15.922,
+      "Storage Level": 518.979
     }
   ],
   "296.1": [
@@ -95872,6 +97250,16 @@
       "date": "2026-12-14",
       "volume_ML": 482.266,
       "Storage Level": 476.217
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 476.531,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 476.531,
+      "Storage Level": 476.203
     }
   ],
   "625.1": [
@@ -96550,6 +97938,16 @@
       "date": "2026-12-14",
       "volume_ML": 24954.48,
       "Storage Level": 222.01
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 23759.37,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 23759.37,
+      "Storage Level": 221.765
     }
   ],
   "657.1": [
@@ -97229,6 +98627,16 @@
       "date": "2026-12-14",
       "volume_ML": 62877.14,
       "Storage Level": 241.067
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 60183.13,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 60183.13,
+      "Storage Level": 240.396
     }
   ],
   "RES_BENWLOR": [
@@ -97909,6 +99317,16 @@
       "date": "2026-12-14",
       "volume_ML": 611.0,
       "Storage Level": 13.938
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 611.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 611.0,
+      "Storage Level": 13.938
     }
   ],
   "228265A": [
@@ -98489,6 +99907,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 138.0
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 138.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 138.0
     }
   ],
@@ -99071,6 +100498,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 252.167
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 249.667,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 249.667
     }
   ],
   "228267A": [
@@ -99652,6 +101088,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 45.222
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 45.5,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 45.5
     }
   ],
   "229102A": [
@@ -100329,6 +101774,16 @@
       "date": "2026-12-14",
       "volume_ML": 153272.722,
       "Storage Level": 51.755
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 152768.944,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 152768.944,
+      "Storage Level": 51.674
     }
   ],
   "229111A": [
@@ -101008,6 +102463,16 @@
       "date": "2026-12-14",
       "volume_ML": 2999.833,
       "Storage Level": 24.853
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2987.889,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2987.889,
+      "Storage Level": 24.853
     }
   ],
   "233272A": [
@@ -101682,6 +103147,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1826.737,
+      "Storage Level": 21.67
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1826.737,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1826.737,
       "Storage Level": 21.67
     }
@@ -102361,6 +103836,16 @@
       "date": "2026-12-14",
       "volume_ML": 1684.553,
       "Storage Level": 164.677
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1684.553,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1684.553,
+      "Storage Level": 164.677
     }
   ],
   "ODSS_18335_WSLAHD.1": [
@@ -103036,6 +104521,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 945.742,
+      "Storage Level": 218.331
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 945.742,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 945.742,
       "Storage Level": 218.331
     }
@@ -103717,6 +105212,16 @@
       "date": "2026-12-14",
       "volume_ML": 10808.459,
       "Storage Level": 240.74
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10808.459,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10808.459,
+      "Storage Level": 240.74
     }
   ],
   "ODSS_12030_STAMN.1": [
@@ -104296,6 +105801,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 25172.005
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 25138.97,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 25138.97
     }
   ],
   "ODSS_21139_WSLAHD.1": [
@@ -104972,6 +106486,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 41632.282,
+      "Storage Level": 199.305
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 41632.282,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 41632.282,
       "Storage Level": 199.305
     }
@@ -105651,6 +107175,16 @@
       "date": "2026-12-14",
       "volume_ML": 49316.311,
       "Storage Level": 194.133
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 49316.311,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 49316.311,
+      "Storage Level": 194.133
     }
   ],
   "ODSS_11933_STAMN.1": [
@@ -106232,6 +107766,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 49262.18
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 49139.92,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 49139.92
     }
   ],
   "ODSS_53437_WSLAHD.1": [
@@ -106911,6 +108454,16 @@
       "date": "2026-12-14",
       "volume_ML": 4614.434,
       "Storage Level": 129.506
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4559.916,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4559.916,
+      "Storage Level": 129.49
     }
   ],
   "ODSS_57614_WSLAHD.1": [
@@ -107588,6 +109141,16 @@
       "date": "2026-12-14",
       "volume_ML": 71431.296,
       "Storage Level": 157.204
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 71431.296,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 71431.296,
+      "Storage Level": 157.204
     }
   ],
   "ODSS_57389_WSLAHD.1": [
@@ -108263,6 +109826,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 42176.765,
+      "Storage Level": 58.203
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42176.765,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 42176.765,
       "Storage Level": 58.203
     }
@@ -108943,6 +110516,16 @@
       "date": "2026-12-14",
       "volume_ML": 4710.528,
       "Storage Level": 129.535
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4710.528,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4710.528,
+      "Storage Level": 129.535
     }
   ],
   "ODSS_46394_STAMN.1": [
@@ -109521,6 +111104,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 4652.25
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4652.25,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 4652.25
     }
   ],
@@ -110201,6 +111793,16 @@
       "date": "2026-12-14",
       "volume_ML": 1117.366,
       "Storage Level": 198.313
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1117.107,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1117.107,
+      "Storage Level": 198.311
     }
   ],
   "ODSS_18327_WSLAHD.1": [
@@ -110877,6 +112479,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1069.014,
+      "Storage Level": 44.981
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1069.014,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1069.014,
       "Storage Level": 44.981
     }
@@ -111559,6 +113171,16 @@
       "date": "2026-12-14",
       "volume_ML": 9592.215,
       "Storage Level": 212.246
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 9592.215,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 9592.215,
+      "Storage Level": 212.246
     }
   ],
   "ODSS_45321_STAMN.1": [
@@ -112139,6 +113761,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 31977.587
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 31977.587,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 31977.587
     }
   ],
@@ -112818,6 +114449,16 @@
       "date": "2026-12-14",
       "volume_ML": 49196.907,
       "Storage Level": 194.094
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 49089.934,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 49089.934,
+      "Storage Level": 194.06
     }
   ],
   "ODSS_57570_WSLAHD.1": [
@@ -113494,6 +115135,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 26183.648,
+      "Storage Level": 188.549
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 26183.648,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 26183.648,
       "Storage Level": 188.549
     }
@@ -114173,6 +115824,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1196.625,
+      "Storage Level": 198.94
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1196.625,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1196.625,
       "Storage Level": 198.94
     }
@@ -114855,6 +116516,16 @@
       "date": "2026-12-14",
       "volume_ML": 10959.854,
       "Storage Level": 240.775
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10959.854,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10959.854,
+      "Storage Level": 240.775
     }
   ],
   "ODSS_58804_WSLAHD.1": [
@@ -115533,6 +117204,16 @@
       "date": "2026-12-14",
       "volume_ML": 2019.53,
       "Storage Level": 70.527
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2019.53,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2019.53,
+      "Storage Level": 70.527
     }
   ],
   "ODSS_11962_STAMN.1": [
@@ -116114,6 +117795,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 6875.7
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6857.425,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6857.425
     }
   ],
   "ODSS_21140_WSLAHD.1": [
@@ -116792,6 +118482,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 26260.939,
+      "Storage Level": 188.586
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 26260.939,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 26260.939,
       "Storage Level": 188.586
     }
@@ -117473,6 +119173,16 @@
       "date": "2026-12-14",
       "volume_ML": 42251.59,
       "Storage Level": 58.211
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42251.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 42251.59,
+      "Storage Level": 58.211
     }
   ],
   "ODSS_45533_WSLAHD.1": [
@@ -118152,6 +119862,16 @@
       "date": "2026-12-14",
       "volume_ML": 6802.46,
       "Storage Level": 198.201
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6789.864,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6789.864,
+      "Storage Level": 198.181
     }
   ],
   "ODSS_11463_STAMN.1": [
@@ -118733,6 +120453,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 2058.84
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2087.995,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2087.995
     }
   ],
   "ODSS_18332_STAMN.1": [
@@ -119313,6 +121042,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1197.305
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1197.305,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1197.305
     }
   ],
@@ -119993,6 +121731,16 @@
       "date": "2026-12-14",
       "volume_ML": 40604.814,
       "Storage Level": 210.983
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 40604.814,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 40604.814,
+      "Storage Level": 210.983
     }
   ],
   "ODSS_22257_STAMN.1": [
@@ -120573,6 +122321,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 42545.696
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42545.696,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 42545.696
     }
   ],
@@ -121251,6 +123008,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 4866.74,
+      "Storage Level": 241.35
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4866.74,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 4866.74,
       "Storage Level": 241.35
     }
@@ -121932,6 +123699,16 @@
       "date": "2026-12-14",
       "volume_ML": 40577.221,
       "Storage Level": 210.975
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 40577.221,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 40577.221,
+      "Storage Level": 210.975
     }
   ],
   "ODSS_47359_WSLAHD.1": [
@@ -122610,6 +124387,16 @@
       "date": "2026-12-14",
       "volume_ML": 3973.161,
       "Storage Level": 199.864
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3973.161,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3973.161,
+      "Storage Level": 199.864
     }
   ],
   "ODSS_11418_STAMN.1": [
@@ -123191,6 +124978,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 41614.39
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 41597.72,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 41597.72
     }
   ],
   "ODSS_11453_STAMN.1": [
@@ -123772,6 +125568,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 42576.46
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42533.19,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 42533.19
     }
   ],
   "ODSS_11633_STAMN.1": [
@@ -124353,6 +126158,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 29615.41
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 29573.53,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 29573.53
     }
   ],
   "ODSS_55089_WSLAHD.1": [
@@ -125032,6 +126846,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1268.382,
+      "Storage Level": 23.104
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1268.382,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1268.382,
       "Storage Level": 23.104
     }
@@ -125715,6 +127539,16 @@
       "date": "2026-12-14",
       "volume_ML": 1270.537,
       "Storage Level": 23.114
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1270.537,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1270.537,
+      "Storage Level": 23.114
     }
   ],
   "ODSS_46394_WSLAHD.1": [
@@ -126396,6 +128230,16 @@
       "date": "2026-12-14",
       "volume_ML": 4652.25,
       "Storage Level": 201.03
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4652.25,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4652.25,
+      "Storage Level": 201.03
     }
   ],
   "225225A": [
@@ -127075,6 +128919,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 160856.883,
+      "Storage Level": 76.124
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 160856.883,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 160856.883,
       "Storage Level": 76.124
     }
@@ -127783,6 +129637,17 @@
       "volume_ML": 196762.556,
       "Storage Level": 47.482,
       "Water Course Level": 47.251
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 196857.889,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 196857.889,
+      "Water Course Level": 47.251,
+      "Storage Level": 47.492
     }
   ],
   "228269A": [
@@ -128366,6 +130231,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 126.722
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 126.056,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 126.056
     }
   ],
   "230216A": [
@@ -129044,6 +130918,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 17848.615,
+      "Storage Level": 446.675
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 17848.615,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 17848.615,
       "Storage Level": 446.675
     }
@@ -129726,6 +131610,16 @@
       "date": "2026-12-14",
       "volume_ML": 186989.95,
       "Storage Level": 138.696
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 186989.95,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 186989.95,
+      "Storage Level": 138.696
     }
   ],
   "226236A": [
@@ -130404,6 +132298,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 6363.0,
+      "Storage Level": 47.439
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6363.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 6363.0,
       "Storage Level": 47.439
     }
@@ -131087,6 +132991,16 @@
       "date": "2026-12-14",
       "volume_ML": 22112.624,
       "Storage Level": 396.567
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 22112.624,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 22112.624,
+      "Storage Level": 396.567
     }
   ],
   "ODSS_47866_WSLAHD.1": [
@@ -131765,6 +133679,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 30788.084,
+      "Storage Level": 72.644
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 30788.084,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 30788.084,
       "Storage Level": 72.644
     }
@@ -132447,6 +134371,16 @@
       "date": "2026-12-14",
       "volume_ML": 32084.758,
       "Storage Level": 173.956
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 32084.758,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 32084.758,
+      "Storage Level": 173.956
     }
   ],
   "ODSS_47683_WSLAHD.1": [
@@ -133124,6 +135058,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1189.694,
+      "Storage Level": 198.915
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1189.694,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1189.694,
       "Storage Level": 198.915
     }
@@ -133805,6 +135749,16 @@
       "date": "2026-12-14",
       "volume_ML": 14438.287,
       "Storage Level": 82.604
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 14438.287,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 14438.287,
+      "Storage Level": 82.604
     }
   ],
   "ODSS_18315_WSLAHD.1": [
@@ -134482,6 +136436,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 26750.295,
+      "Storage Level": 149.825
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 26750.295,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 26750.295,
       "Storage Level": 149.825
     }
@@ -135162,6 +137126,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 943.678,
+      "Storage Level": 218.321
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 943.678,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 943.678,
       "Storage Level": 218.321
     }
@@ -135845,6 +137819,16 @@
       "date": "2026-12-14",
       "volume_ML": 6698.944,
       "Storage Level": 151.422
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6653.002,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6653.002,
+      "Storage Level": 151.392
     }
   ],
   "ODSS_18319_WSLAHD.1": [
@@ -136525,6 +138509,16 @@
       "date": "2026-12-14",
       "volume_ML": 2018.75,
       "Storage Level": 70.525
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2018.75,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2018.75,
+      "Storage Level": 70.525
     }
   ],
   "ODSS_18325_WSLAHD.1": [
@@ -137202,6 +139196,16 @@
       "date": "2026-12-14",
       "volume_ML": 1423.608,
       "Storage Level": 86.22
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1423.608,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1423.608,
+      "Storage Level": 86.22
     }
   ],
   "ODSS_18320_STAMN.1": [
@@ -137781,6 +139785,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 73059.405
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 73059.405,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 73059.405
     }
   ],
@@ -138461,6 +140474,16 @@
       "date": "2026-12-14",
       "volume_ML": 31203.067,
       "Storage Level": 72.753
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 31203.067,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 31203.067,
+      "Storage Level": 72.753
     }
   ],
   "ODSS_18317_STAMN.1": [
@@ -139044,6 +141067,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 11915.207
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11915.207,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11915.207
     }
   ],
   "ODSS_18325_STAMN.1": [
@@ -139625,6 +141657,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 1479.093
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1479.093,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1479.093
     }
   ],
   "ODSS_18326_STAMN.1": [
@@ -140205,6 +142246,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 4957.82
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4957.82,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 4957.82
     }
   ],
@@ -140884,6 +142934,16 @@
       "date": "2026-12-14",
       "volume_ML": 9555.896,
       "Storage Level": 212.231
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 9539.561,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 9539.561,
+      "Storage Level": 212.224
     }
   ],
   "222538": [
@@ -141564,6 +143624,16 @@
       "date": "2026-12-14",
       "volume_ML": 1952840.347,
       "Storage Level": 1140.524
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1951672.986,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1951672.986,
+      "Storage Level": 1140.51
     }
   ],
   "ODSS_18317_WSLAHD.1": [
@@ -142242,6 +144312,16 @@
       "date": "2026-12-14",
       "volume_ML": 11535.347,
       "Storage Level": 227.633
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11535.347,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11535.347,
+      "Storage Level": 227.633
     }
   ],
   "ODSS_18320_WSLAHD.1": [
@@ -142918,6 +144998,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 72045.591,
+      "Storage Level": 157.275
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 72045.591,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 72045.591,
       "Storage Level": 157.275
     }
@@ -143599,6 +145689,16 @@
       "date": "2026-12-14",
       "volume_ML": 568661.663,
       "Storage Level": 907.176
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 568381.399,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 568381.399,
+      "Storage Level": 907.166
     }
   ],
   "ODSS_18106_STAMN.1": [
@@ -144179,6 +146279,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 10641.7
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10641.7,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 10641.7
     }
   ],
@@ -144761,6 +146870,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 1179.944
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1179.944,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1179.944
     }
   ],
   "ODSS_18319_STAMN.1": [
@@ -145341,6 +147459,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 2039.0
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2039.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 2039.0
     }
   ],
@@ -146019,6 +148146,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 1054.781,
+      "Storage Level": 44.953
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1054.781,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 1054.781,
       "Storage Level": 44.953
     }
@@ -146700,6 +148837,16 @@
       "date": "2026-12-14",
       "volume_ML": 22734.049,
       "Storage Level": 1209.068
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 22559.028,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 22559.028,
+      "Storage Level": 1209.024
     }
   ],
   "229410A": [
@@ -147281,6 +149428,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 168.278
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 169.389,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 169.389
     }
   ],
   "ODSS_45534_WSLAHD.1": [
@@ -147960,6 +150116,16 @@
       "date": "2026-12-14",
       "volume_ML": 41446.439,
       "Storage Level": 199.262
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 41446.439,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 41446.439,
+      "Storage Level": 199.262
     }
   ],
   "ODSS_11709_STAMN.1": [
@@ -148541,6 +150707,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 1155.78
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1154.915,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1154.915
     }
   ],
   "130351A": [
@@ -149223,6 +151398,16 @@
       "date": "2026-12-14",
       "volume_ML": 2198.158,
       "Storage Level": 124.389
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2193.6,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2193.6,
+      "Storage Level": 124.382
     }
   ],
   "ODSS_18315_STAMN.1": [
@@ -149804,6 +151989,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 29073.33
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 29073.33,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 29073.33
     }
   ],
@@ -150485,6 +152679,16 @@
       "date": "2026-12-14",
       "volume_ML": 1977931.502,
       "Storage Level": 276.997
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1975706.64,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1975706.64,
+      "Storage Level": 276.973
     }
   ],
   "143049A": [
@@ -151165,6 +153369,16 @@
       "date": "2026-12-14",
       "volume_ML": 23582.897,
       "Storage Level": 49.868
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 23553.608,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 23553.608,
+      "Storage Level": 49.856
     }
   ],
   "41200212": [
@@ -151843,6 +154057,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 60381.96,
+      "Storage Level": 138.29
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 60381.96,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 60381.96,
       "Storage Level": 138.29
     }
@@ -152526,6 +154750,16 @@
       "date": "2026-12-14",
       "volume_ML": 89427.088,
       "Storage Level": 221.993
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 89400.819,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 89400.819,
+      "Storage Level": 221.991
     }
   ],
   "sp-o10298": [
@@ -153206,6 +155440,16 @@
       "date": "2026-12-14",
       "volume_ML": 3121894.746,
       "Storage Level": 474.076
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3122933.864,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3122933.864,
+      "Storage Level": 474.094
     }
   ],
   "141014A": [
@@ -153886,6 +156130,16 @@
       "date": "2026-12-14",
       "volume_ML": 4713.098,
       "Storage Level": 44.846
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4711.833,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4711.833,
+      "Storage Level": 44.843
     }
   ],
   "41200214": [
@@ -154564,6 +156818,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 6876.18,
+      "Storage Level": 138.3
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6876.18,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 6876.18,
       "Storage Level": 138.3
     }
@@ -155246,6 +157510,16 @@
       "date": "2026-12-14",
       "volume_ML": 402480.597,
       "Storage Level": 120.838
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 401907.441,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 401907.441,
+      "Storage Level": 120.828
     }
   ],
   "sp-o11590": [
@@ -156022,6 +158296,17 @@
       "volume_ML": 13701.988,
       "Water Course Discharge": 3.378,
       "Storage Level": 408.129
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 13693.22,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 13693.22,
+      "Water Course Discharge": 2.679,
+      "Storage Level": 408.121
     }
   ],
   "138121A": [
@@ -156702,6 +158987,16 @@
       "date": "2026-12-14",
       "volume_ML": 59590.12,
       "Storage Level": 216.634
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 59484.646,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 59484.646,
+      "Storage Level": 216.605
     }
   ],
   "142108A": [
@@ -157381,6 +159676,16 @@
       "date": "2026-12-14",
       "volume_ML": 14262.524,
       "Storage Level": 20.39
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 14244.096,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 14244.096,
+      "Storage Level": 20.385
     }
   ],
   "sp-o10814": [
@@ -158061,6 +160366,16 @@
       "date": "2026-12-14",
       "volume_ML": 110193.442,
       "Storage Level": 124.734
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 110679.377,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 110679.377,
+      "Storage Level": 124.745
     }
   ],
   "138112A": [
@@ -158740,6 +161055,16 @@
       "date": "2026-12-14",
       "volume_ML": 45957.471,
       "Storage Level": 135.001
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 45937.394,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 45937.394,
+      "Storage Level": 134.996
     }
   ],
   "141013A": [
@@ -159419,6 +161744,16 @@
       "date": "2026-12-14",
       "volume_ML": 595.062,
       "Storage Level": 152.338
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 593.929,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 593.929,
+      "Storage Level": 152.331
     }
   ],
   "143036A": [
@@ -160096,6 +162431,16 @@
       "date": "2026-12-14",
       "volume_ML": 976700.021,
       "Storage Level": 65.126
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 977644.639,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 977644.639,
+      "Storage Level": 65.138
     }
   ],
   "41200216": [
@@ -160771,6 +163116,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 3242.59,
+      "Storage Level": 138.3
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3242.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 3242.59,
       "Storage Level": 138.3
     }
@@ -161450,6 +163805,16 @@
       "date": "2026-12-14",
       "volume_ML": 5747.351,
       "Storage Level": 41.333
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 5747.351,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 5747.351,
+      "Storage Level": 41.333
     }
   ],
   "138122A": [
@@ -162126,6 +164491,16 @@
       "date": "2026-12-14",
       "volume_ML": 3188.01,
       "Storage Level": 92.843
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3187.02,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3187.02,
+      "Storage Level": 92.842
     }
   ],
   "141012A": [
@@ -162803,6 +165178,16 @@
       "date": "2026-12-14",
       "volume_ML": 16244.552,
       "Storage Level": 25.284
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 16209.397,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 16209.397,
+      "Storage Level": 25.274
     }
   ],
   "143047A": [
@@ -163481,6 +165866,16 @@
       "date": "2026-12-14",
       "volume_ML": 4255.759,
       "Storage Level": 74.391
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4252.158,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4252.158,
+      "Storage Level": 74.385
     }
   ],
   "sp-o10438": [
@@ -164162,6 +166557,16 @@
       "date": "2026-12-14",
       "volume_ML": 25061.587,
       "Storage Level": 124.201
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 25219.888,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 25219.888,
+      "Storage Level": 124.215
     }
   ],
   "143111A": [
@@ -164840,6 +167245,16 @@
       "date": "2026-12-14",
       "volume_ML": 84774.991,
       "Storage Level": 154.932
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 85063.962,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 85063.962,
+      "Storage Level": 154.967
     }
   ],
   "41200211": [
@@ -165518,6 +167933,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 416.32,
+      "Storage Level": 138.23
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 416.32,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 416.32,
       "Storage Level": 138.23
     }
@@ -166201,6 +168626,16 @@
       "date": "2026-12-14",
       "volume_ML": 7007.59,
       "Storage Level": 138.3
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 7007.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 7007.59,
+      "Storage Level": 138.3
     }
   ],
   "sp-o11454": [
@@ -166882,6 +169317,16 @@
       "date": "2026-12-14",
       "volume_ML": 73192.537,
       "Water Course Discharge": 0.181
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 73170.958,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 73170.958,
+      "Water Course Discharge": 0.039
     }
   ],
   "138012A": [
@@ -167561,6 +170006,16 @@
       "date": "2026-12-14",
       "volume_ML": 731.707,
       "Storage Level": 101.056
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 686.796,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 686.796,
+      "Storage Level": 100.842
     }
   ],
   "141011A": [
@@ -168239,6 +170694,16 @@
       "date": "2026-12-14",
       "volume_ML": 8086.403,
       "Storage Level": 292.942
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 8082.223,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 8082.223,
+      "Storage Level": 292.939
     }
   ],
   "142801A": [
@@ -168918,6 +171383,16 @@
       "date": "2026-12-14",
       "volume_ML": 110725.895,
       "Storage Level": 33.7
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 110513.476,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 110513.476,
+      "Storage Level": 33.684
     }
   ],
   "143048A": [
@@ -169596,6 +172071,16 @@
       "date": "2026-12-14",
       "volume_ML": 770.07,
       "Storage Level": 92.596
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 767.564,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 767.564,
+      "Storage Level": 92.583
     }
   ],
   "145021A": [
@@ -170275,6 +172760,16 @@
       "date": "2026-12-14",
       "volume_ML": 44375.807,
       "Storage Level": 207.157
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 44365.919,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 44365.919,
+      "Storage Level": 207.154
     }
   ],
   "146034A": [
@@ -170954,6 +173449,16 @@
       "date": "2026-12-14",
       "volume_ML": 6717.187,
       "Storage Level": 168.046
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6713.165,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6713.165,
+      "Storage Level": 168.037
     }
   ],
   "RE851": [
@@ -171634,6 +174139,16 @@
       "date": "2026-12-14",
       "volume_ML": 1837.67,
       "Storage Level": 341.99
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1834.53,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1834.53,
+      "Storage Level": 341.98
     }
   ],
   "SB898": [
@@ -172312,6 +174827,16 @@
       "date": "2026-12-14",
       "volume_ML": 273.71,
       "Storage Level": 16.96
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 274.04,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 274.04,
+      "Storage Level": 16.97
     }
   ],
   "143234A": [
@@ -172991,6 +175516,16 @@
       "date": "2026-12-14",
       "volume_ML": 18666.282,
       "Storage Level": 63.317
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 18658.591,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 18658.591,
+      "Storage Level": 63.315
     }
   ],
   "RE852": [
@@ -173668,6 +176203,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 129.0,
+      "Storage Level": 344.35
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 129.0,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 129.0,
       "Storage Level": 344.35
     }
@@ -174349,6 +176894,16 @@
       "date": "2026-12-14",
       "volume_ML": 2012.77,
       "Storage Level": 353.58
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2012.12,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2012.12,
+      "Storage Level": 353.58
     }
   ],
   "RE604A": [
@@ -175027,6 +177582,16 @@
       "date": "2026-12-14",
       "volume_ML": 2042.63,
       "Storage Level": 362.9
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2040.85,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2040.85,
+      "Storage Level": 362.89
     }
   ],
   "143228A": [
@@ -175706,6 +178271,16 @@
       "date": "2026-12-14",
       "volume_ML": 6974.377,
       "Storage Level": 110.027
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6971.919,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6971.919,
+      "Storage Level": 110.024
     }
   ],
   "145033A": [
@@ -176383,6 +178958,16 @@
       "date": "2026-12-14",
       "volume_ML": 103339.01,
       "Storage Level": 63.637
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 103251.021,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 103251.021,
+      "Storage Level": 63.63
     }
   ],
   "ODSS_21167_WSLAHD.1": [
@@ -177063,6 +179648,16 @@
       "date": "2026-12-14",
       "volume_ML": 6815.788,
       "Storage Level": 198.223
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6815.788,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6815.788,
+      "Storage Level": 198.223
     }
   ],
   "ODSS_18335_STAMN.1": [
@@ -177643,6 +180238,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 981.749
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 981.749,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 981.749
     }
   ],
@@ -178225,6 +180829,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 23747.83
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 23705.58,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 23705.58
     }
   ],
   "130314C": [
@@ -178906,6 +181519,16 @@
       "date": "2026-12-14",
       "volume_ML": 23100.685,
       "Storage Level": 201.414
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 23095.603,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 23095.603,
+      "Storage Level": 201.413
     }
   ],
   "ODSS_61742_WSLAHD.1": [
@@ -179582,6 +182205,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 4844.23,
+      "Storage Level": 241.316
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4844.23,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 4844.23,
       "Storage Level": 241.316
     }
@@ -180261,6 +182894,16 @@
       "date": "2026-12-14",
       "volume_ML": 1118.66,
       "Storage Level": 198.32
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1118.66,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1118.66,
+      "Storage Level": 198.32
     }
   ],
   "ODSS_45532_WSLAHD.1": [
@@ -180937,6 +183580,16 @@
       "date": "2026-12-14",
       "volume_ML": 26479.162,
       "Storage Level": 149.718
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 26433.87,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 26433.87,
+      "Storage Level": 149.7
     }
   ],
   "ODSS_22257_SLEVELM.1": [
@@ -181612,6 +184265,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 42251.59,
+      "Storage Level": 58.211
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42251.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 42251.59,
       "Storage Level": 58.211
     }
@@ -182290,6 +184953,16 @@
       "date": "2026-12-14",
       "volume_ML": 28800.129,
       "Storage Level": 73.215
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 28794.057,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 28794.057,
+      "Storage Level": 73.214
     }
   ],
   "229130A": [
@@ -182966,6 +185639,16 @@
       "date": "2026-12-14",
       "volume_ML": 22219.0,
       "Storage Level": 16.28
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 22214.111,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 22214.111,
+      "Storage Level": 16.278
     }
   ],
   "425049": [
@@ -183545,6 +186228,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 481050.7
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 484931.78,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 484931.78
     }
   ],
   "210102": [
@@ -184222,6 +186914,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 20088.383,
+      "Storage Level": 155.522
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 20088.383,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 20088.383,
       "Storage Level": 155.522
     }
@@ -184903,6 +187605,16 @@
       "date": "2026-12-14",
       "volume_ML": 246081.113,
       "Storage Level": 183.466
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 245912.36,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 245912.36,
+      "Storage Level": 183.466
     }
   ],
   "143235A": [
@@ -185579,6 +188291,16 @@
       "date": "2026-12-14",
       "volume_ML": 24028.805,
       "Storage Level": 95.919
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 24103.536,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 24103.536,
+      "Storage Level": 95.944
     }
   ],
   "RE690": [
@@ -186359,6 +189081,17 @@
       "volume_ML": 2005.27,
       "Storage Level": 583.52,
       "Water Course Level": 0.209
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1993.78,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1993.78,
+      "Storage Level": 583.5,
+      "Water Course Level": 0.21
     }
   ],
   "SB903": [
@@ -187035,6 +189768,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 124.98,
+      "Storage Level": 5.43
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 124.98,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 124.98,
       "Storage Level": 5.43
     }
@@ -187717,6 +190460,16 @@
       "date": "2026-12-14",
       "volume_ML": 175.66,
       "Storage Level": 6.14
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 175.95,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 175.95,
+      "Storage Level": 6.14
     }
   ],
   "145108A": [
@@ -188395,6 +191148,16 @@
       "date": "2026-12-14",
       "volume_ML": 207.248,
       "Storage Level": 119.564
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 207.123,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 207.123,
+      "Storage Level": 119.559
     }
   ],
   "146033A": [
@@ -189058,6 +191821,31 @@
       "date": "2026-12-11",
       "volume_ML": 313644.314,
       "Storage Level": 94.699
+    },
+    {
+      "date": "2026-12-12",
+      "volume_ML": 313644.314,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-13",
+      "volume_ML": 313644.314,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-14",
+      "volume_ML": 312698.581,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 312698.581,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 312698.581,
+      "Storage Level": 94.634
     }
   ],
   "RE704": [
@@ -189737,6 +192525,16 @@
       "date": "2026-12-14",
       "volume_ML": 33974.33,
       "Storage Level": 138.54
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 33826.79,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 33826.79,
+      "Storage Level": 138.51
     }
   ],
   "RE931": [
@@ -190417,6 +193215,16 @@
       "date": "2026-12-14",
       "volume_ML": 214.38,
       "Storage Level": 120.28
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 214.15,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 214.15,
+      "Storage Level": 120.27
     }
   ],
   "145035A": [
@@ -191093,6 +193901,16 @@
       "date": "2026-12-14",
       "volume_ML": 10912.893,
       "Storage Level": 14.594
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10707.675,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10707.675,
+      "Storage Level": 14.593
     }
   ],
   "RE604B": [
@@ -191772,6 +194590,16 @@
       "date": "2026-12-14",
       "volume_ML": 2598.76,
       "Storage Level": 360.26
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2600.51,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2600.51,
+      "Storage Level": 360.26
     }
   ],
   "RE670": [
@@ -192450,6 +195278,16 @@
       "date": "2026-12-14",
       "volume_ML": 7228.48,
       "Storage Level": 493.83
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 7212.13,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 7212.13,
+      "Storage Level": 493.82
     }
   ],
   "RE750": [
@@ -193127,6 +195965,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 12631.38,
+      "Storage Level": 187.27
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 12630.34,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 12630.34,
       "Storage Level": 187.27
     }
   ],
@@ -193807,6 +196655,16 @@
       "date": "2026-12-14",
       "volume_ML": 452.73,
       "Storage Level": 6.57
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 451.39,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 451.39,
+      "Storage Level": 6.55
     }
   ],
   "143305A": [
@@ -194485,6 +197343,16 @@
       "date": "2026-12-14",
       "volume_ML": 303019.736,
       "Storage Level": 97.008
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 302904.96,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 302904.96,
+      "Storage Level": 97.004
     }
   ],
   "RE961": [
@@ -195162,6 +198030,16 @@
       "date": "2026-12-14",
       "volume_ML": 488.88,
       "Storage Level": 29.5
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 486.67,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 486.67,
+      "Storage Level": 29.48
     }
   ],
   "41200215": [
@@ -195837,6 +198715,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 3542.04,
+      "Storage Level": 138.3
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3542.04,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 3542.04,
       "Storage Level": 138.3
     }
@@ -196516,6 +199404,16 @@
       "date": "2026-12-14",
       "volume_ML": 31203.067,
       "Storage Level": 72.753
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 31203.067,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 31203.067,
+      "Storage Level": 72.753
     }
   ],
   "ODSS_57330_WSLAHD.1": [
@@ -197193,6 +200091,16 @@
       "date": "2026-12-14",
       "volume_ML": 11430.551,
       "Storage Level": 227.548
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11430.551,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11430.551,
+      "Storage Level": 227.548
     }
   ],
   "SAWMBOSS.1": [
@@ -197771,6 +200679,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 293.66
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 293.66,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 293.66
     }
   ],
@@ -198452,6 +201369,16 @@
       "date": "2026-12-14",
       "volume_ML": 31343.6,
       "Storage Level": 35.79
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 31343.6,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 31343.6,
+      "Storage Level": 35.79
     }
   ],
   "136026A": [
@@ -199130,6 +202057,16 @@
       "date": "2026-12-14",
       "volume_ML": 6279.595,
       "Storage Level": 64.086
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 6221.894,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 6221.894,
+      "Storage Level": 64.045
     }
   ],
   "SAWBARS.1": [
@@ -199809,6 +202746,16 @@
       "date": "2026-12-14",
       "volume_ML": 3992.3,
       "Storage Level": 23.7
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3992.3,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3992.3,
+      "Storage Level": 23.7
     }
   ],
   "SAWMASS.1": [
@@ -200388,6 +203335,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 95.74
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 95.74,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 95.74
     }
   ],
@@ -201069,6 +204025,16 @@
       "date": "2026-12-14",
       "volume_ML": 17.02,
       "Storage Level": 9.51
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 17.02,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 17.02,
+      "Storage Level": 9.51
     }
   ],
   "SAWWARRRS.1": [
@@ -201745,6 +204711,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 3224.98,
+      "Storage Level": 11.23
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3224.98,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 3224.98,
       "Storage Level": 11.23
     }
@@ -202425,6 +205401,16 @@
       "date": "2026-12-14",
       "volume_ML": 25279.61,
       "Storage Level": 32.15
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 25279.61,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 25279.61,
+      "Storage Level": 32.15
     }
   ],
   "SAWBAWR.1": [
@@ -203100,6 +206086,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 87.32,
+      "Storage Level": 8.07
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 87.32,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 87.32,
       "Storage Level": 8.07
     }
@@ -203780,6 +206776,16 @@
       "date": "2026-12-14",
       "volume_ML": 25.63,
       "Storage Level": 7.77
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 25.63,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 25.63,
+      "Storage Level": 7.77
     }
   ],
   "SAWKACKRS.1": [
@@ -204457,6 +207463,16 @@
       "date": "2026-12-14",
       "volume_ML": 14746.46,
       "Storage Level": 40.01
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 14746.46,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 14746.46,
+      "Storage Level": 40.01
     }
   ],
   "SAWLPRS.1": [
@@ -205132,6 +208148,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 11991.61,
+      "Storage Level": 33.37
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11991.61,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 11991.61,
       "Storage Level": 33.37
     }
@@ -205812,6 +208838,16 @@
       "date": "2026-12-14",
       "volume_ML": 10338.59,
       "Storage Level": 9.1
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10338.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10338.59,
+      "Storage Level": 9.1
     }
   ],
   "SAWCLRNDWR.1": [
@@ -206488,6 +209524,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 216.4,
+      "Storage Level": 8.96
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 216.4,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 216.4,
       "Storage Level": 8.96
     }
@@ -207168,6 +210214,16 @@
       "date": "2026-12-14",
       "volume_ML": 2241.54,
       "Storage Level": 12.68
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2241.54,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2241.54,
+      "Storage Level": 12.68
     }
   ],
   "SAWSPARRS.1": [
@@ -207845,6 +210901,16 @@
       "date": "2026-12-14",
       "volume_ML": 34208.14,
       "Storage Level": 26.1
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 34208.14,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 34208.14,
+      "Storage Level": 26.1
     }
   ],
   "SAWMILBRS.1": [
@@ -208520,6 +211586,16 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 12107.54,
+      "Storage Level": 23.09
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 12107.54,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 12107.54,
       "Storage Level": 23.09
     }
@@ -209200,6 +212276,16 @@
       "date": "2026-12-14",
       "volume_ML": 41294.91,
       "Storage Level": 1067.233
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 41294.91,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 41294.91,
+      "Storage Level": 1067.233
     }
   ],
   "212211": [
@@ -209878,6 +212964,16 @@
       "date": "2026-12-14",
       "volume_ML": 188161.14,
       "Storage Level": 317.5
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 188044.58,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 188044.58,
+      "Storage Level": 317.5
     }
   ],
   "215212.3": [
@@ -210483,6 +213579,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 89745.375
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 89623.75,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 89623.75
     }
   ],
   "212220": [
@@ -211159,6 +214264,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 65738.86,
+      "Storage Level": 299.44
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 65665.78,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 65665.78,
       "Storage Level": 299.44
     }
   ],
@@ -211837,6 +214952,16 @@
       "date": "2026-12-14",
       "volume_ML": 1201.91,
       "Storage Level": 35.46
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1206.6,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1206.6,
+      "Storage Level": 35.47
     }
   ],
   "130205B": [
@@ -212514,6 +215639,16 @@
       "date": "2026-12-14",
       "volume_ML": 1290.87,
       "Storage Level": 170.66
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1309.65,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1309.65,
+      "Storage Level": 170.69
     }
   ],
   "213240": [
@@ -213192,6 +216327,16 @@
       "date": "2026-12-14",
       "volume_ML": 43074.33,
       "Storage Level": 59.38
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 42922.06,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 42922.06,
+      "Storage Level": 59.38
     }
   ],
   "A4260514": [
@@ -213868,6 +217013,16 @@
       "date": "2026-12-14",
       "volume_ML": 20770.26,
       "Storage Level": 13.227
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 20631.167,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 20631.167,
+      "Storage Level": 13.207
     }
   ],
   "A4260518": [
@@ -214640,6 +217795,17 @@
       "volume_ML": 27343.751,
       "Storage Level": 6.138,
       "Water Temperature": 25.23
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 27359.423,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 27359.423,
+      "Storage Level": 6.14,
+      "Water Temperature": 25.68
     }
   ],
   "A4260902": [
@@ -215414,6 +218580,17 @@
       "volume_ML": 28420.142,
       "Storage Level": 3.24,
       "Water Temperature": 24.74
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 28417.851,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 28417.851,
+      "Storage Level": 3.24,
+      "Water Temperature": 25.25
     }
   ],
   "A4260516": [
@@ -216090,6 +219267,16 @@
       "date": "2026-12-14",
       "volume_ML": 37714.217,
       "Storage Level": 9.866
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 37614.171,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 37614.171,
+      "Storage Level": 9.858
     }
   ],
   "125015A": [
@@ -216766,6 +219953,16 @@
       "date": "2026-12-14",
       "volume_ML": 147749.952,
       "Storage Level": 290.018
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 147724.386,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 147724.386,
+      "Storage Level": 290.016
     }
   ],
   "130104A": [
@@ -217444,6 +220641,16 @@
       "date": "2026-12-14",
       "volume_ML": 18206.203,
       "Storage Level": 122.862
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 18233.533,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 18233.533,
+      "Storage Level": 122.87
     }
   ],
   "136020A": [
@@ -218124,6 +221331,16 @@
       "date": "2026-12-14",
       "volume_ML": 29297.792,
       "Storage Level": 3.839
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 30122.925,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 30122.925,
+      "Storage Level": 3.947
     }
   ],
   "110014A": [
@@ -218803,6 +222020,16 @@
       "date": "2026-12-14",
       "volume_ML": 331522.386,
       "Storage Level": 667.071
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 330583.153,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 330583.153,
+      "Storage Level": 667.038
     }
   ],
   "119008A": [
@@ -219480,6 +222707,16 @@
       "date": "2026-12-14",
       "volume_ML": 636.922,
       "Storage Level": 6.743
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 636.157,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 636.157,
+      "Storage Level": 6.742
     }
   ],
   "130314B": [
@@ -220158,6 +223395,16 @@
       "date": "2026-12-14",
       "volume_ML": 23005.696,
       "Storage Level": 201.39
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 22994.282,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 22994.282,
+      "Storage Level": 201.387
     }
   ],
   "130338A": [
@@ -220835,6 +224082,16 @@
       "date": "2026-12-14",
       "volume_ML": 17916.28,
       "Storage Level": 170.579
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 17957.491,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 17957.491,
+      "Storage Level": 170.586
     }
   ],
   "130350B": [
@@ -221512,6 +224769,16 @@
       "date": "2026-12-14",
       "volume_ML": 7704.071,
       "Storage Level": 104.752
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 7712.693,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 7712.693,
+      "Storage Level": 104.756
     }
   ],
   "135010B": [
@@ -222191,6 +225458,16 @@
       "date": "2026-12-14",
       "volume_ML": 3800.988,
       "Storage Level": 2.214
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 3758.677,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 3758.677,
+      "Storage Level": 2.194
     }
   ],
   "119007A": [
@@ -222868,6 +226145,16 @@
       "date": "2026-12-14",
       "volume_ML": 701.671,
       "Storage Level": 3.356
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 739.762,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 739.762,
+      "Storage Level": 3.42
     }
   ],
   "120211A": [
@@ -223546,6 +226833,16 @@
       "date": "2026-12-14",
       "volume_ML": 110421.411,
       "Storage Level": 562.467
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 110401.494,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 110401.494,
+      "Storage Level": 562.464
     }
   ],
   "126004A": [
@@ -224224,6 +227521,16 @@
       "date": "2026-12-14",
       "volume_ML": 59874.75,
       "Storage Level": 56.896
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 60025.191,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 60025.191,
+      "Storage Level": 56.912
     }
   ],
   "122010A": [
@@ -224901,6 +228208,16 @@
       "date": "2026-12-14",
       "volume_ML": 439568.154,
       "Storage Level": 84.361
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 439210.271,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 439210.271,
+      "Storage Level": 84.352
     }
   ],
   "120016A": [
@@ -225579,6 +228896,16 @@
       "date": "2026-12-14",
       "volume_ML": 1405395.338,
       "Storage Level": 151.666
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1400678.666,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1400678.666,
+      "Storage Level": 151.639
     }
   ],
   "130305A": [
@@ -226256,6 +229583,16 @@
       "date": "2026-12-14",
       "volume_ML": 4447.438,
       "Storage Level": 133.306
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4458.053,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4458.053,
+      "Storage Level": 133.317
     }
   ],
   "130360A": [
@@ -226934,6 +230271,16 @@
       "date": "2026-12-14",
       "volume_ML": 143.95,
       "Storage Level": 253.046
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 143.202,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 143.202,
+      "Storage Level": 253.039
     }
   ],
   "136024A": [
@@ -227613,6 +230960,16 @@
       "date": "2026-12-14",
       "volume_ML": 173116.189,
       "Storage Level": 61.962
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 172890.528,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 172890.528,
+      "Storage Level": 61.948
     }
   ],
   "120299A": [
@@ -228292,6 +231649,16 @@
       "date": "2026-12-14",
       "volume_ML": 991.135,
       "Storage Level": 125.807
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 995.822,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 995.822,
+      "Storage Level": 125.817
     }
   ],
   "125008A": [
@@ -228972,6 +232339,16 @@
       "date": "2026-12-14",
       "volume_ML": 2886.778,
       "Storage Level": 45.425
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2875.499,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2875.499,
+      "Storage Level": 45.409
     }
   ],
   "130109A": [
@@ -229652,6 +233029,16 @@
       "date": "2026-12-14",
       "volume_ML": 12396.82,
       "Storage Level": 81.89
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 12351.432,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 12351.432,
+      "Storage Level": 81.874
     }
   ],
   "130216A": [
@@ -230331,6 +233718,16 @@
       "date": "2026-12-14",
       "volume_ML": 368335.813,
       "Storage Level": 195.858
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 366807.979,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 366807.979,
+      "Storage Level": 195.838
     }
   ],
   "135008A": [
@@ -231011,6 +234408,16 @@
       "date": "2026-12-14",
       "volume_ML": 11566.04,
       "Storage Level": 16.185
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 11478.722,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 11478.722,
+      "Storage Level": 16.15
     }
   ],
   "135009A": [
@@ -231691,6 +235098,16 @@
       "date": "2026-12-14",
       "volume_ML": 533395.399,
       "Storage Level": 75.015
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 533044.365,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 533044.365,
+      "Storage Level": 75.008
     }
   ],
   "136023A": [
@@ -232371,6 +235788,16 @@
       "date": "2026-12-14",
       "volume_ML": 30687.13,
       "Storage Level": 19.183
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 31121.437,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 31121.437,
+      "Storage Level": 19.249
     }
   ],
   "125003A": [
@@ -233050,6 +236477,16 @@
       "date": "2026-12-14",
       "volume_ML": 4091.202,
       "Storage Level": 31.99
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4076.71,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4076.71,
+      "Storage Level": 31.98
     }
   ],
   "136003C": [
@@ -233729,6 +237166,16 @@
       "date": "2026-12-14",
       "volume_ML": 8743.111,
       "Storage Level": 93.136
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 8532.583,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 8532.583,
+      "Storage Level": 93.062
     }
   ],
   "136113A": [
@@ -234408,6 +237855,16 @@
       "date": "2026-12-14",
       "volume_ML": 154840.148,
       "Storage Level": 227.63
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 154757.782,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 154757.782,
+      "Storage Level": 227.625
     }
   ],
   "136115A": [
@@ -235088,6 +238545,16 @@
       "date": "2026-12-14",
       "volume_ML": 16811.032,
       "Storage Level": 315.645
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 16794.939,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 16794.939,
+      "Storage Level": 315.638
     }
   ],
   "136024B": [
@@ -235767,6 +239234,16 @@
       "date": "2026-12-14",
       "volume_ML": 173207.511,
       "Storage Level": 61.967
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 173003.363,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 173003.363,
+      "Storage Level": 61.955
     }
   ],
   "120012A": [
@@ -236446,6 +239923,16 @@
       "date": "2026-12-14",
       "volume_ML": 15008.208,
       "Storage Level": 20.372
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 15246.184,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 15246.184,
+      "Storage Level": 20.42
     }
   ],
   "130106A": [
@@ -237420,6 +240907,19 @@
       "Water Course Discharge": 7.182,
       "Water Course Level": 7.509,
       "Storage Level": 102.98
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 8253.403,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 8253.403,
+      "Water Temperature": 29.5,
+      "Water Course Discharge": 6.642,
+      "Water Course Level": 7.505,
+      "Storage Level": 102.976
     }
   ],
   "130304B": [
@@ -238099,6 +241599,16 @@
       "date": "2026-12-14",
       "volume_ML": 10673.742,
       "Storage Level": 80.308
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10662.744,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10662.744,
+      "Storage Level": 80.305
     }
   ],
   "130354A": [
@@ -238778,6 +242288,16 @@
       "date": "2026-12-14",
       "volume_ML": 15323.484,
       "Storage Level": 156.934
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 15180.567,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 15180.567,
+      "Storage Level": 156.894
     }
   ],
   "416409A": [
@@ -239458,6 +242978,16 @@
       "date": "2026-12-14",
       "volume_ML": 67695.779,
       "Storage Level": 314.044
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 68105.701,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 68105.701,
+      "Storage Level": 314.068
     }
   ],
   "422349A": [
@@ -240138,6 +243668,16 @@
       "date": "2026-12-14",
       "volume_ML": 370.814,
       "Storage Level": 370.33
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 358.528,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 358.528,
+      "Storage Level": 370.273
     }
   ],
   "136205A": [
@@ -240816,6 +244356,16 @@
       "date": "2026-12-14",
       "volume_ML": 607.987,
       "Storage Level": 264.36
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 606.519,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 606.519,
+      "Storage Level": 264.354
     }
   ],
   "138008A": [
@@ -241493,6 +245043,16 @@
       "date": "2026-12-14",
       "volume_ML": 4944.946,
       "Storage Level": 2.641
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4926.238,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4926.238,
+      "Storage Level": 2.625
     }
   ],
   "4222008A": [
@@ -242171,6 +245731,16 @@
       "date": "2026-12-14",
       "volume_ML": 4597.001,
       "Storage Level": 198.17
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 4730.161,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 4730.161,
+      "Storage Level": 198.24
     }
   ],
   "416401A": [
@@ -242850,6 +246420,16 @@
       "date": "2026-12-14",
       "volume_ML": 527.449,
       "Storage Level": 262.519
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 532.329,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 532.329,
+      "Storage Level": 262.531
     }
   ],
   "416406A": [
@@ -243529,6 +247109,16 @@
       "date": "2026-12-14",
       "volume_ML": 784.08,
       "Storage Level": 250.142
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 791.033,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 791.033,
+      "Storage Level": 250.161
     }
   ],
   "136120A": [
@@ -244207,6 +247797,16 @@
       "date": "2026-12-14",
       "volume_ML": 1711.508,
       "Storage Level": 167.834
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1703.218,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1703.218,
+      "Storage Level": 167.82
     }
   ],
   "136215A": [
@@ -244885,6 +248485,16 @@
       "date": "2026-12-14",
       "volume_ML": 721.621,
       "Storage Level": 295.034
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 721.727,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 721.727,
+      "Storage Level": 295.035
     }
   ],
   "136316A": [
@@ -245563,6 +249173,16 @@
       "date": "2026-12-14",
       "volume_ML": 206073.895,
       "Storage Level": 280.5
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 206130.81,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 206130.81,
+      "Storage Level": 280.503
     }
   ],
   "422315B": [
@@ -246241,6 +249861,16 @@
       "date": "2026-12-14",
       "volume_ML": 93470.295,
       "Storage Level": 471.376
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 93678.227,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 93678.227,
+      "Storage Level": 471.394
     }
   ],
   "422358B": [
@@ -246919,6 +250549,16 @@
       "date": "2026-12-14",
       "volume_ML": 11306.666,
       "Storage Level": 296.294
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10981.593,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10981.593,
+      "Storage Level": 296.184
     }
   ],
   "136210A": [
@@ -247597,6 +251237,16 @@
       "date": "2026-12-14",
       "volume_ML": 131913.305,
       "Storage Level": 307.164
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 132172.382,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 132172.382,
+      "Storage Level": 307.175
     }
   ],
   "4222007A": [
@@ -248275,6 +251925,16 @@
       "date": "2026-12-14",
       "volume_ML": 2542.669,
       "Storage Level": 201.272
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 2670.663,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 2670.663,
+      "Storage Level": 201.388
     }
   ],
   "138013B": [
@@ -248953,6 +252613,16 @@
       "date": "2026-12-14",
       "volume_ML": 12881.706,
       "Storage Level": 3.182
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 12865.85,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 12865.85,
+      "Storage Level": 3.177
     }
   ],
   "422214A": [
@@ -249632,6 +253302,16 @@
       "date": "2026-12-14",
       "volume_ML": 10048.95,
       "Storage Level": 193.948
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 10030.641,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 10030.641,
+      "Storage Level": 193.942
     }
   ],
   "422212B": [
@@ -250311,6 +253991,16 @@
       "date": "2026-12-14",
       "volume_ML": 82453.747,
       "Storage Level": 207.146
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 82048.246,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 82048.246,
+      "Storage Level": 207.132
     }
   ],
   "422340A": [
@@ -250990,6 +254680,16 @@
       "date": "2026-12-14",
       "volume_ML": 709.519,
       "Storage Level": 412.302
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 724.19,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 724.19,
+      "Storage Level": 412.347
     }
   ],
   "416315A": [
@@ -251862,6 +255562,18 @@
       "Water Course Level": 405.311,
       "Water Course Discharge": 0.0,
       "Storage Level": 405.29
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 152841.55,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 152841.55,
+      "Water Course Level": 405.306,
+      "Water Course Discharge": 0.0,
+      "Storage Level": 405.31
     }
   ],
   "A4260553": [
@@ -252539,6 +256251,16 @@
       "date": "2026-12-14",
       "volume_ML": 653204.67,
       "Storage Level": 26.807
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 647120.06,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 647120.06,
+      "Storage Level": 26.756
     }
   ],
   "ODSS_22241_STAMN.1": [
@@ -253118,6 +256840,15 @@
     },
     {
       "date": "2026-12-14",
+      "volume_ML": 9538432.829
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 9538432.829,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
       "volume_ML": 9538432.829
     }
   ],
@@ -254928,6 +258659,15 @@
     {
       "date": "2026-12-14",
       "volume_ML": 44630.89
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 44630.89,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 44630.89
     }
   ],
   "212243.3": [
@@ -255672,6 +259412,16 @@
       "date": "2026-12-14",
       "volume_ML": 302.12,
       "Storage Level": 885.78
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 302.13,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 302.13,
+      "Storage Level": 885.78
     }
   ],
   "212283": [
@@ -256265,6 +260015,16 @@
     {
       "date": "2026-12-14",
       "volume_ML": 1552.44,
+      "Storage Level": 974.59
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 1534.59,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 1534.59,
       "Storage Level": 974.59
     }
   ],
@@ -257143,6 +260903,16 @@
       "date": "2026-12-14",
       "volume_ML": 141.435,
       "Water Temperature": 25.49
+    },
+    {
+      "date": "2026-12-15",
+      "volume_ML": 140.988,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-16",
+      "volume_ML": 140.988,
+      "Water Temperature": 25.42
     }
   ]
 }
